@@ -32,7 +32,8 @@ What I check before an agent is allowed to touch real systems. Each line links b
 ## Operations
 
 - [ ] Every tool call is logged with its arguments and a run ID.
-- [ ] Dashboards show success rate, steps per run, cost and latency.
+- [ ] Dashboards show success rate, steps per run, cost and latency (median and p95). ([10](10-cost-and-latency.md))
+- [ ] Per-run step, time and cost budgets are enforced in code. ([10](10-cost-and-latency.md))
 - [ ] There is a kill switch that disables the agent without a deploy.
 - [ ] Someone owns it: a named team gets the alerts.
 - [ ] A rollback plan exists for prompt, model and tool changes.

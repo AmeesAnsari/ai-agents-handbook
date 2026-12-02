@@ -4,7 +4,7 @@
 
 My working notes on designing, building and running LLM agents in production. Each chapter has a short explanation, the trade-offs I care about, and links to the primary sources.
 
-These notes come from building AI and automation services (speech scoring, incident automation, IoT pipelines) and from reading the sources listed in each chapter. Last reviewed **November 2026**.
+These notes come from building AI and automation services (speech scoring, incident automation, IoT pipelines) and from reading the sources listed in each chapter. Last reviewed **December 2026**.
 
 ## Chapters
 
@@ -19,6 +19,7 @@ These notes come from building AI and automation services (speech scoring, incid
 | 07 | [Guardrails and security](chapters/07-guardrails-and-security.md) | Enforce limits in the runtime, not in the prompt. Assume tool output is hostile. |
 | 08 | [Multi-agent systems](chapters/08-multi-agent.md) | Split into several agents only when one agent's context or tool list stops working. |
 | 09 | [Production checklist](chapters/09-production-checklist.md) | What I check before an agent touches real systems. |
+| 10 | [Cost and latency](chapters/10-cost-and-latency.md) | Budget steps, tokens and time like accuracy, and enforce the limits in code. |
 
 ## How to use these notes
 
